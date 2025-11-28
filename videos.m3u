@@ -1,0 +1,85 @@
+#EXTM3U
+
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/79/Canal_2_TCS.png/960px-Canal_2_TCS.png", CANAL 2 SV
+https://telecorporacion-es.cdn.vustreams.com/live/d3e259fa-736d-46b0-b1c9-71caf946ace9/live.isml/live.m3u8
+
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/62/TCS_35_2017.png/960px-TCS_35_2017.png", TCS+ SV
+https://telecorporacion.cdn.vustreams.com/live/19b307cf-3f2d-44cb-bce6-0fd65365c56a/live.isml/live.m3u8
+
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e8/Canal_6_TCS.png/500px-Canal_6_TCS.png", CANAL 6 SV
+https://telecorporacion.cdn.vustreams.com/live/b164ebe7-decf-4a5a-8aea-5bb56fb92dfc/live.isml/live.m3u8
+
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/3/33/Agape_8_2001.png/960px-Agape_8_2001.png" ,CANAL 8 SV
+https://5fc584f3f19c9.streamlock.net/agape/smil:agape.smil/playlist.m3u8
+
+#EXTINF:-1 tvg-logo="https://i.imgur.com/cDKBoJW.png", CANAL 10 SV
+https://5ca3e84a76d30.streamlock.net/tves/videotves/playlist.m3u8
+
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/f/fc/Tutvcanal11.png", CANAL 11 SV
+https://stream.giostreaming.app:19360/canal11/canal11.m3u8
+
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/ca/CANAL12_2025_EST%C3%81_CON_VOS.png/500px-CANAL12_2025_EST%C3%81_CON_VOS.png", CANAL 12 SV
+https://alba-sv-c12-c12.stream.mediatiquestream.com/index.m3u8
+
+#EXTINF:-1 tvg-logo="https://i.imgur.com/MeqEx98.jpeg", TABERTV SV
+https://5fc584f3f19c9.streamlock.net/tabertv/videotabertv/playlist.m3u8
+
+#EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/1498684702747774983/rSyuDSmo_400x400.jpg", CANAL 19 SV
+https://mgvchannel19-ioriver-cdn.encoders.immergo.tv/0/streamPlaylist.m3u8
+
+#EXTINF:-1 tvg-logo="https://i.imgur.com/dpOh0u6.jpeg", CANAL 21 SV
+https://mgvchannel21-ioriver-cdn.encoders.immergo.tv/0/streamPlaylist.m3u8
+
+#EXTINF:-1 tvg-logo="https://i.imgur.com/ZV3kM2P.jpeg", CANAL TRV SV
+https://stream.ontvmx.com/ontv/CNMLXR0Z6FPtGdjcI4/playlist.m3u8
+
+#EXTINF:-1 tvg-logo="https://envivo.rtvcanal57.com/img/logocanal57.png", CANAL 57 SV
+https://stream.giostreaming.app:19360/rtvcanal57/rtvcanal57.m3u8
+
+#EXTINF:-1 tvg-logo="https://i.imgur.com/jaBxxpt.png", SOL TV SV
+https://rtmp.info/soltvelsalvador/envivo/playlist.m3u8
+
+#EXTINF:-1 tvg-logo="https://i.imgur.com/zOHtopC.jpeg", AURORA MEDIA GT
+https://cdn.streamhispanatv.net:3417/live/auroramflive.m3u8
+
+#EXTINF:-1 tvg-logo="https://i.imgur.com/3fAlfIg.jpeg", CANAL 13 GT
+https://tv91.hostingnuclear.com:19360/intercable/intercable.m3u8
+
+#EXTINF:-1 tvg-logo="https://www.prensario.net/multimedios/imgs/63524_750.jpg", AZTECA INTER MX
+https://azt-mun.otteravision.com/azt/mun/mun.m3u8
+
+#EXTINF:-1 tvg-logo="https://www.tvenvivo.com.ar/wp-content/uploads/2023/10/las-estrellas.png", LAS ESTRELLAS MX
+https://channel01-onlymex.akamaized.net/hls/live/2022749/event01/index.m3u8
+
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/2/22/Estrella_TV_Logo_2020.png", ESTRELLA TV USA
+https://estrellatv-plex.amagi.tv/playlistR1080p.m3u8
+
+#EXTINF:-1 tvg-logo="https://i.imgur.com/u36LaEU.jpeg", SONY NOVELAS
+https://spt-novelas-1-us.canelatv.wurl.tv/2000.m3u8
+
+#EXTINF:-1 tvg-logo="https://i.imgur.com/YLarhbZ.jpeg", NOVELISIMA VE
+https://pubads.g.doubleclick.net/ssai/event/8QpjAnHCQQqBxFVRdDQXCA/master.m3u8
+
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/Multimedios_Canal_Seis_Logo.svg/960px-Multimedios_Canal_Seis_Logo.svg.png", MULTIMEDIOS MX
+https://mdstrm.com/live-stream-playlist/5f2d9d6ff17144074bd8a284.m3u8
+
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/b/b9/Sony_Channel_Logo.png", SONY CHANNEL MX
+https://fl41.moveonjoy.com/Sony_Movie_Channel/index.m3u8
+
+#EXTINF:-1 tvg-logo="https://i.imgur.com/zR6Fi2Y.jpeg", TELERITMO MX
+https://mdstrm.com/live-stream-playlist/57b4dc126338448314449d0c.m3u8
+
+#EXTINF:-1 tvg-logo="https://www.retroplustv.com/gallery/LOGO%20RETRO%20PLUS%20582X198-ts1680109231.jpg", RETROPLUS CL
+https://scl.edge.grupoz.cl/retroplustvuno/live/playlist.m3u8
+
+#EXTINF:-1 tvg-logo="https://i.imgur.com/3Y9rIa1.jpeg", HITS MEXICANOS MX
+https://e46fa4a445464f8a9150fa7d510eb85c.mediatailor.us-west-2.amazonaws.com/v1/manifest/2d2d0d97b0e548f025b2598a69b55bf30337aa0e/npp/7ad7548f-cc44-4a1b-9aff-34610417fe1b/4.m3u8
+
+#EXTINF:-1 tvg-logo="https://i.imgur.com/WXU5Z8o.jpeg", RETRO CHANNEL
+https://5fd5567570c0e.streamlock.net/theretrochannel/stream/chunklist_w1242740836.m3u8
+
+#EXTINF:-1 tvg-logo="https://i.imgur.com/N7AtEoL.jpeg", ENLACE
+https://livecdn.enlace.plus/enlace/smil:enlace-hd.smil/chunklist_b2752000_sleng.m3u8
+
+#EXTINF:-1 tvg-logo="https://lovetvchannels.com/wp-content/uploads/2025/04/LoveThePlanet_circle.png", LOVE THE PLANET ES
+https://amg01821-lovetvchannels-lovetheplanetsp-tivify-tivify-vycsr.amagi.tv/1080p/index.m3u8
